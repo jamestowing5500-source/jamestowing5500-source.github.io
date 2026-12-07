@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TOWGRID — Know the price before the hook | Detroit metro towing</title>
+<meta name="description" content="Towing and roadside help in metro Detroit with an itemized price before dispatch, a live truck on your map, and online release from our lots. Launching February 2027.">
+<meta property="og:title" content="TOWGRID — Towing, in plain sight.">
+<meta property="og:description" content="Price before the hook. See your truck. Get your car back online. Launching in metro Detroit, Feb 2027.">
+<meta name="theme-color" content="#1A1D23">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231A1D23'/%3E%3Cpath d='M8 8h16M8 16h16M8 24h16M8 8v16M16 8v16M24 8v16' stroke='%232A2E36' stroke-width='2'/%3E%3Ccircle cx='24' cy='16' r='4' fill='%23FF5A1F'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--o:#FF5A1F;--o7:#C2410C;--a:#1A1D23;--a7:#2A2E36;--c:#F4F4F5;--n6:#52525B;--n4:#A1A1AA;--g:#22C55E}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--a);background:#fff;line-height:1.55;-webkit-font-smoothing:antialiased}
+a{color:inherit}.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+:focus-visible{outline:2px solid var(--o);outline-offset:2px}
+header{position:sticky;top:0;z-index:10;background:var(--a);border-bottom:1px solid var(--a7)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{display:flex;align-items:center;gap:10px;color:#fff;font-weight:800;letter-spacing:.06em;text-decoration:none}
+nav a{color:#fff;opacity:.8;text-decoration:none;margin-left:22px;font-size:14px;font-weight:500}nav a:hover{opacity:1}
+@media(max-width:720px){nav a:not(.btn){display:none}}
+.btn{display:inline-flex;align-items:center;gap:8px;border-radius:10px;padding:14px 22px;font-weight:600;font-size:16px;text-decoration:none;border:0;cursor:pointer;font-family:inherit}
+.btn-p{background:var(--o);color:var(--a)}.btn-p:hover{background:#FF7A45}
+.btn-g{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.25)}.btn-g:hover{background:rgba(255,255,255,.08)}
+nav .btn{padding:9px 16px;font-size:14px;opacity:1;color:var(--a)}
+.hero{background:var(--a);color:#fff;position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:0;opacity:.07;background:repeating-linear-gradient(135deg,var(--o) 0 2px,transparent 2px 28px)}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center;padding-top:80px;padding-bottom:88px}
+@media(max-width:900px){.hero .wrap{grid-template-columns:1fr;padding-top:48px}}
+.pill{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(255,255,255,.15);background:rgba(255,255,255,.05);border-radius:99px;padding:5px 12px;font-size:13px;color:rgba(255,255,255,.85)}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--o)}
+h1{font-size:clamp(40px,6vw,64px);line-height:1.04;letter-spacing:-.02em;font-weight:800;margin:20px 0}
+h1 span{color:var(--o)}
+.lead{font-size:20px;color:rgba(255,255,255,.75);max-width:560px;margin:0 0 28px}
+.ctas{display:flex;gap:12px;flex-wrap:wrap}
+.checks{list-style:none;padding:0;margin:28px 0 0;display:grid;grid-template-columns:1fr 1fr;gap:8px;font-size:14px;color:rgba(255,255,255,.72)}
+.checks li:before{content:"✓";color:var(--o);font-weight:700;margin-right:8px}
+@media(max-width:560px){.checks{grid-template-columns:1fr}}
+.quote{background:#fff;color:var(--a);border-radius:16px;padding:26px;box-shadow:0 30px 60px rgba(0,0,0,.35)}
+.quote small{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--o7)}
+.quote h3{margin:4px 0 16px;font-size:20px}
+.row{display:flex;justify-content:space-between;gap:16px;font-size:14px;padding:6px 0;color:var(--n6)}.row b{color:var(--a);font-weight:600;font-variant-numeric:tabular-nums}
+.total{display:flex;justify-content:space-between;align-items:baseline;border-top:1px solid #E4E4E7;margin-top:10px;padding-top:14px;font-weight:600}
+.total b{font-size:28px;font-variant-numeric:tabular-nums}
+.quote p{font-size:12px;color:var(--n6);margin:12px 0 0}
+section{padding:88px 0}h2{font-size:34px;letter-spacing:-.015em;margin:0 0 10px;line-height:1.15}
+.sub{color:var(--n6);max-width:640px;margin:0}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:40px}
+@media(max-width:900px){.grid3{grid-template-columns:1fr}}
+.step{background:var(--c);border-radius:16px;padding:26px;position:relative;border:1px solid #E4E4E7}
+.step .n{position:absolute;right:20px;top:12px;font-size:52px;font-weight:900;color:rgba(26,29,35,.06)}
+.ic{width:40px;height:40px;border-radius:10px;background:var(--a);display:grid;place-items:center;color:var(--o);font-weight:800}
+.step h3,.card h3{margin:16px 0 6px;font-size:18px}.step p,.card p{margin:0;font-size:15px;color:var(--n6)}
+.concrete{background:var(--c)}
+.card{background:#fff;border-radius:16px;padding:24px;box-shadow:0 1px 2px rgba(0,0,0,.05);border:1px solid rgba(0,0,0,.05)}
+.card .bar{width:28px;height:4px;background:var(--o);border-radius:2px}
+.rates{margin-top:28px;background:#fff;border-radius:16px;padding:24px;border:1px solid rgba(0,0,0,.05);font-size:15px;color:var(--n6)}
+.rates strong{color:var(--a)}
+.dark{background:var(--a);color:#fff}.dark .sub{color:rgba(255,255,255,.72)}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+@media(max-width:900px){.split{grid-template-columns:1fr}}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.tile{border:1px solid rgba(255,255,255,.1);background:rgba(255,255,255,.04);border-radius:16px;padding:20px}
+.tile b{display:block;margin-bottom:4px}.tile span{font-size:14px;color:rgba(255,255,255,.65)}
+.saas{margin-top:32px;border-radius:18px;padding:36px;background:linear-gradient(135deg,var(--o),#E8470F);display:flex;justify-content:space-between;gap:24px;align-items:center;flex-wrap:wrap}
+.saas h3{font-size:26px;margin:0 0 6px;color:#fff}.saas p{margin:0;color:var(--a);max-width:640px;font-weight:500}
+.saas .btn{background:var(--a);color:#fff}
+form{display:grid;gap:12px;margin-top:28px;max-width:560px}
+.f2{display:grid;grid-template-columns:1fr 1fr;gap:12px}@media(max-width:560px){.f2{grid-template-columns:1fr}}
+label{font-size:13px;font-weight:600;display:block;margin-bottom:4px}
+input,select{width:100%;padding:13px 14px;border-radius:10px;border:1px solid #71717A;font:inherit;font-size:15px;background:#fff;color:var(--a)}
+.dark input,.dark select{border-color:rgba(255,255,255,.25);background:var(--a7);color:#fff}
+.ok{display:none;padding:14px 16px;border-radius:10px;background:#DCFCE7;color:#14532D;font-weight:500}
+.fine{font-size:12px;color:var(--n4)}
+footer{background:#0F1115;color:var(--n4);padding:40px 0;font-size:13px}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <a class="logo" href="#" aria-label="TOWGRID home">
+    <svg width="28" height="28" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="6" fill="#2A2E36"/><path d="M8 8h16M8 16h16M8 24h16M8 8v16M16 8v16M24 8v16" stroke="#52525B" stroke-width="1.5"/><circle cx="24" cy="16" r="4" fill="#FF5A1F"/></svg>
+    TOWGRID</a>
+  <nav><a href="#how">How it works</a><a href="#lots">Towed?</a><a href="#business">For business</a><a class="btn btn-p" href="#join">Get launch access</a></nav>
+</div></header>
+
+<main>
+<section class="hero" style="padding:0"><div class="wrap">
+  <div>
+    <span class="pill"><span class="dot"></span> Launching in metro Detroit · February 2027</span>
+    <h1>Know the price <span>before the hook.</span></h1>
+    <p class="lead">See the truck. Get your car back online. Towing and roadside help that treats you like a customer, not a captive.</p>
+    <div class="ctas">
+      <a class="btn btn-p" href="#join">Get launch access →</a>
+      <a class="btn btn-g" href="#business">Property manager, police or insurer?</a>
+    </div>
+    <ul class="checks"><li>Itemized quote before dispatch</li><li>Live GPS tracking</li><li>Cards accepted, 24/7 online release</li><li>Posted rates in every jurisdiction</li></ul>
+  </div>
+  <div class="quote" aria-label="Sample quote">
+    <small>Sample quote</small>
+    <h3>Light-duty tow · 12 km</h3>
+    <div class="row"><span>Base rate, light-duty tow</span><b>$75.00</b></div>
+    <div class="row"><span>Hook-up</span><b>$25.00</b></div>
+    <div class="row"><span>Mileage (4 km beyond 8 km included)</span><b>$10.00</b></div>
+    <div class="total"><span>Total</span><b>$110.00</b></div>
+    <p>Weekday daytime, from our posted retail rate card. Your exact quote is calculated before you confirm. There are no other fees.</p>
+  </div>
+</div></section>
+
+<section id="how"><div class="wrap">
+  <h2>How it works</h2>
+  <p class="sub">Three steps, about a minute on your phone. No hold music, no “we’ll tell you when we get there.”</p>
+  <div class="grid3">
+    <div class="step"><span class="n">1</span><div class="ic">⌖</div><h3>Tell us where you are</h3><p>Drop a pin or share your location. Pick a tow or roadside service: jump, tire, lockout, fuel or winch-out.</p></div>
+    <div class="step"><span class="n">2</span><div class="ic">$</div><h3>Approve the exact price</h3><p>You see an itemized quote from our posted rates before anyone is dispatched. That number is what you pay.</p></div>
+    <div class="step"><span class="n">3</span><div class="ic">➜</div><h3>Watch your truck arrive</h3><p>Live map, ETA, your driver’s first name and unit number. Text STATUS any time for an update.</p></div>
+  </div>
+</div></section>
+
+<section class="concrete"><div class="wrap">
+  <h2>Posted rates. Plain rules.</h2>
+  <p class="sub">Towing has a trust problem. Our software checks every charge against the rules where you were towed (rate caps, storage billing, drop fees and release requirements) before an invoice is issued.</p>
+  <div class="grid3">
+    <div class="card"><div class="bar"></div><h3>Upfront, itemized prices</h3><p>Every line shown before you confirm. Invoices match quotes.</p></div>
+    <div class="card"><div class="bar"></div><h3>Cards everywhere, never cash-only</h3><p>Card, Apple Pay or Google Pay on the truck, at the lot, or online at 2 a.m.</p></div>
+    <div class="card"><div class="bar"></div><h3>Photos before every non-consent tow</h3><p>Signage, vehicle condition and authorization are documented and checked against local rules.</p></div>
+    <div class="card"><div class="bar"></div><h3>No hook-and-hold games</h3><p>If you return before we leave, the drop-fee rules for your jurisdiction apply automatically.</p></div>
+    <div class="card"><div class="bar"></div><h3>Get your car back online</h3><p>Find it by plate, see the exact charges, pay, and drive out. The gate camera reads your plate.</p></div>
+    <div class="card"><div class="bar"></div><h3>Honest storage reminders</h3><p>We text you on day 1, 3 and 7 so storage never quietly piles up.</p></div>
+  </div>
+  <div class="rates"><strong>Our posted retail rates.</strong> Light-duty tow base $75 + hookup $25, 8 km included, then $2.50/km. Jump, lockout or fuel from $75. After-hours (before 7 a.m., after 7 p.m., weekends) ×1.25.</div>
+</div></section>
+
+<section id="lots" class="dark"><div class="wrap split">
+  <div>
+    <h2>Towed? Get it back without the runaround.</h2>
+    <p class="sub">Our storage lots run on license-plate recognition. Look up your car by plate, see every charge, upload your documents and pay online. When you arrive, the exit camera reads your plate and the gate opens. No window line at midnight.</p>
+  </div>
+  <div class="tiles">
+    <div class="tile"><b>Search by plate</b><span>Every vehicle is logged by camera at intake. No phone tag.</span></div>
+    <div class="tile"><b>Exact charges</b><span>Storage days, fees and tow, computed by local rules and itemized.</span></div>
+    <div class="tile"><b>Verified release</b><span>We confirm ID and ownership so only you drive away with your car.</span></div>
+    <div class="tile"><b>Belongings, free</b><span>Retrieve personal property where local rules require it, at no charge.</span></div>
+  </div>
+</div></section>
+
+<section id="business"><div class="wrap">
+  <h2>Built for the people who call tows, too</h2>
+  <div class="grid3">
+    <div class="card"><div class="bar"></div><h3>Property managers</h3><p>Signed PPI authorizations, signage verification, photo evidence on every tow, and a portal for your agents. Standard program at $0; Smart Patrol $249/property/month.</p></div>
+    <div class="card"><div class="bar"></div><h3>Police & municipalities</h3><p>Rotation compliance, response-time SLAs, and police holds that can’t be released without written clearance.</p></div>
+    <div class="card"><div class="bar"></div><h3>Insurers & motor clubs</h3><p>API job intake, live status links, and itemized invoices that match the quote, every time.</p></div>
+  </div>
+  <div class="saas">
+    <div><h3>Independent tower? Run your company on TOWGRID.</h3><p>Dispatch Brain, driver app, Smart Lot automation, lien timelines and jurisdiction-aware billing. From $49 per truck/month.</p></div>
+    <a class="btn" href="#join" data-role="Independent tower (TOWGRID OS)">Talk to us →</a>
+  </div>
+</div></section>
+
+<section id="join" class="dark"><div class="wrap split">
+  <div>
+    <h2>Get launch access</h2>
+    <p class="sub">We go live across Wayne, Oakland and Macomb on February 1, 2027. Leave your details and we’ll reach out: early roadside memberships ($9.99 Basic, $19.99 Plus) for drivers, pilot programs for businesses.</p>
+  </div>
+  <div>
+    <form id="f" novalidate>
+      <div class="f2">
+        <div><label for="name">Name</label><input id="name" name="name" autocomplete="name" required></div>
+        <div><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required></div>
+      </div>
+      <div class="f2">
+        <div><label for="role">I am a…</label>
+          <select id="role" name="role">
+            <option>Driver / vehicle owner</option><option>Property manager</option><option>Police / municipality</option><option>Insurer / motor club</option><option>Independent tower (TOWGRID OS)</option><option>Investor</option>
+          </select></div>
+        <div><label for="zip">ZIP code</label><input id="zip" name="zip" inputmode="numeric" maxlength="10" autocomplete="postal-code"></div>
+      </div>
+      <button class="btn btn-p" type="submit">Request access →</button>
+      <div class="ok" id="ok" role="status">Thanks. You’re on the list, and we’ll be in touch before launch.</div>
+      <p class="fine">We only use this to contact you about TOWGRID. No spam, no reselling.</p>
+    </form>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <span>© 2027 TOWGRID · Hazel Park, MI · Towing, in plain sight.</span>
+  <span>Rates shown are posted retail rates and subject to local law. Launching February 2027.</span>
+</div></footer>
+
+<script>
+/* ===== CONFIG: set ONE of these before going live ===== */
+const FORM_ENDPOINT = "";            // e.g. "https://formspree.io/f/xxxxxx" (free). Leave "" to use email fallback.
+const CONTACT_EMAIL = ["jamestowing5500","gmail.com"].join("@"); // split so scrapers don't harvest it; used if FORM_ENDPOINT is empty.
+/* ===================================================== */
+document.querySelectorAll('[data-role]').forEach(a=>a.addEventListener('click',()=>{document.getElementById('role').value=a.dataset.role}));
+document.getElementById('f').addEventListener('submit',async e=>{
+  e.preventDefault();const f=e.target,d=Object.fromEntries(new FormData(f));
+  if(!d.name||!/^\S+@\S+\.\S+$/.test(d.email)){(d.name?f.email:f.name).focus();return}
+  const done=()=>{f.querySelector('button').disabled=true;document.getElementById('ok').style.display='block'};
+  if(FORM_ENDPOINT){
+    try{const r=await fetch(FORM_ENDPOINT,{method:'POST',headers:{'Accept':'application/json','Content-Type':'application/json'},body:JSON.stringify(d)});if(r.ok)return done()}catch(_){}
+  }
+  location.href=`mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent('TOWGRID launch access: '+d.role)}&body=${encodeURIComponent(`Name: ${d.name}\nEmail: ${d.email}\nRole: ${d.role}\nZIP: ${d.zip||''}`)}`;done();
+});
+</script>
+</body>
+</html>
